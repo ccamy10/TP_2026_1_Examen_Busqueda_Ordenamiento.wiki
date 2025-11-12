@@ -6,7 +6,7 @@ Es quien interactúa con el sistema, crea listas, registra nombres y consulta ca
 
 ## Entidades:
 
-* Canción: Representa cada elemento del catálogo musical
+* Canción: Representa cada elemento de la lista musical
 > 
 Atributos: Nombre, Artista, DuraciónSegundos.
 
