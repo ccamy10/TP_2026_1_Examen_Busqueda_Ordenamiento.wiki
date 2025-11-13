@@ -26,7 +26,7 @@ El sistema debe permitir al usuario realizar las siguientes acciones:
 📖 **7. Mostrar listas de reproducción:**
 * Cada lista deberá mostrar todas las canciones agregadas con su formato legible.
 
-**8. Calcular la duración total de una lista (función auxiliar).**
+⌛ **8. Calcular la duración total de una lista (función auxiliar).**
 
 # Requerimientos No Funcionales
 
