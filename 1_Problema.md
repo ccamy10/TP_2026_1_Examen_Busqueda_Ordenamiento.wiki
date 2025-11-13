@@ -7,11 +7,8 @@ Desarrollar un sistema integral de gestión musical que cumpla con los siguiente
 
 ### Funcionalidades Esenciales
 - **Registro de usuarios** - Gestión multi-usuario con identificación única
-- **Creación de listas de reproducción** - Organización personalizada de cancion
-es
-- **Búsqueda inteligente** - Búsqueda por nombre y artista con coincidencias par
-ciales
+- **Creación de listas de reproducción** - Organización personalizada de canciones
+- **Búsqueda inteligente** - Búsqueda por nombre y artista con coincidencias parciales
 - **Ordenamiento por duración** - Implementación del algoritmo QuickSort
-- **Visualización de catálogo** - Acceso completo a todas las canciones disponib
-les
+- **Visualización de catálogo** - Acceso completo a todas las canciones disponibles
 
