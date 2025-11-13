@@ -1,12 +1,17 @@
-# Problema
-
-El proyecto surge de la necesidad de contar con un sistema sencillo y estructurado que permita gestionar música desde una aplicación de consola, ofreciendo al usuario una forma organizada de administrar canciones y listas de reproducción.
+## 🎯 Contexto del Proyecto
+El proyecto surge de la necesidad de contar con un **sistema de gestión musical
+estructurado** que permita a los usuarios organizar su música de manera eficiente a través de una aplicación de consola intuitiva y robusta.
 > 
-El objetivo es desarrollar un sistema de gestión musical, que permita:
+## 🚀 Objetivos Principales
+Desarrollar un sistema integral de gestión musical que cumpla con los siguientes
 
-* Registrar usuarios
-* Crear listas de reproducción
-* Buscar canciones por nombre
-* Ordenar canciones por duración (de menor a mayor)
-* Mostrar canciones disponibles
+### Funcionalidades Esenciales
+- **Registro de usuarios** - Gestión multi-usuario con identificación única
+- **Creación de listas de reproducción** - Organización personalizada de cancion
+es
+- **Búsqueda inteligente** - Búsqueda por nombre y artista con coincidencias par
+ciales
+- **Ordenamiento por duración** - Implementación del algoritmo QuickSort
+- **Visualización de catálogo** - Acceso completo a todas las canciones disponib
+les
 
