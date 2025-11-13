@@ -15,5 +15,4 @@ El sistema está organizado en 4 capas:
 ***
 
 # Diagrama UML Principal
-# 
-<img width="1839" height="691" alt="Captura de pantalla 2025-11-12 212832" src="https://github.com/user-attachments/assets/c78141a0-f633-43bd-a26c-eb38c1c5fcdc" />
+![Screenshot_20251112_215107_Drive](https://github.com/user-attachments/assets/59f95125-0f6e-4bf0-9065-d0f78881c979)
